@@ -2,6 +2,10 @@
 
 A modern example Android application built with **Kotlin**, **Jetpack Compose**, **Material 3**, **ViewModel + StateFlow**, and **Navigation 3**.
 
+## Download APK
+
+- **Direct Download (Android 7.0+):** [TaskTracker-v1.0.0.apk](https://github.com/tusharbfm9-ux/task-tracker-android-example/raw/main/releases/TaskTracker-v1.0.0.apk)
+
 ## Features
 
 - **Daily Progress Summary:** Real-time completion count and linear progress bar.
@@ -9,10 +13,6 @@ A modern example Android application built with **Kotlin**, **Jetpack Compose**,
 - **Create Tasks:** Add new tasks with title, optional note, and priority (`Low`, `Medium`, `High`).
 - **Task Detail Screen:** Tap any task to view full notes, update priority, toggle completion, or delete it.
 - **Delete with Undo:** Deleting a task from the main list shows a Snackbar with an **Undo** action.
-
-## Download APK
-
-Download the ready-to-install APK directly from the [GitHub Releases](https://github.com/tusharbfm9-ux/task-tracker-android-example/releases) page.
 
 ## Build & Test Locally
 
